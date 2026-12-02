@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+secrets/
+
+# Raw and processed data
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# Logs
+logs/*.log
+*.log
