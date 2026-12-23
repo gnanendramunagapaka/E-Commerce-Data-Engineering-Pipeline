@@ -199,7 +199,7 @@ python -m pytest -v
 
 ## Author
 
-**Sai Uma Devi Munagapaka**
+**MUNAGAPAKA SAI GNANENDRA**
 
 GitHub: [gnanendramunagapaka](https://github.com/gnanendramunagapaka)
 
